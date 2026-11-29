@@ -241,6 +241,7 @@ function Header({
             <span className="workspace-label">WORKSPACE / {businessName || "DIN VIRKSOMHET"}</span>
             <a href="/booking">Booking</a>
             <a href="/avvik">Avvik</a>
+            <a href="/capabilities">Funksjoner og bransjepakker</a>
             <a href="/libraries">Biblioteker</a>
             <details className="settings">
               <summary>Innstillinger ⚙</summary>
@@ -268,7 +269,8 @@ function Header({
           </>
         ) : (
           <>
-            <a href="#tilbud">Hva vi tilbyr</a>
+            <a href="#tilbud">Funksjoner</a>
+            <a href="https://vedoystudio.no">Vedoy Studio – utviklingstjenester</a>
             <a href="#slik">Slik fungerer det</a>
             <a href="/libraries">Biblioteker</a>
             <a href="/register">Kom i gang</a>
@@ -290,7 +292,7 @@ function Landing({ login, register }: { login: () => void; register: () => void 
         <div className="grid-glow"></div>
         <div className="hero-inner">
           <div className="eyebrow">
-            <span className="pulse"></span> DIGITAL PARTNER FOR VIRKSOMHETER
+            <span className="pulse"></span> ET PRODUKT FRA VEDOY STUDIO
           </div>
           <h1>
             Få mer gjort.
@@ -298,8 +300,7 @@ function Landing({ login, register }: { login: () => void; register: () => void 
             <span>Med mindre kaos.</span>
           </h1>
           <p>
-            Vedøy Growth gir små og mellomstore bedrifter oversikt over salg, kunder, synlighet og
-            digitale oppgaver samlet på ett sted.
+            Vedøy Growth samler drift, kunder, samarbeid og utvikling i én tilpassbar plattform for virksomheter, foreninger og konsern.
           </p>
           <div className="hero-actions">
             <button className="button button-lime" onClick={register}>
